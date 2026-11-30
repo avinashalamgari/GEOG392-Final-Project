@@ -11,7 +11,7 @@ Scenario: NATO forces moving from Suwałki, Poland to Marijampolė, Lithuania.
 ## Team
 | Role | Name |
 |---|---|
-| Team Lead | Dom |
+| Team Lead | |
 | Elevation data | |
 | Land cover data | |
 | Roads & water data | |
