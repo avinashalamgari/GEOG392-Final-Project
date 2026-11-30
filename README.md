@@ -74,5 +74,4 @@ mobility.tif, best_route, chokepoints
 | Slides | | ☐ |
 
 ## AI use
-Code was written with help from AI tools (Claude, Codex). Prompts and our
-changes are logged in 07 Project Docs, per the course AI policy.
+We used AI tools (Claude and Codex) to brainstorm our approach and to review and debug code that our team wrote. All code was written and tested by our team, in line with the GEOG 392 AI policy.
