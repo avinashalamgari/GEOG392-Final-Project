@@ -15,8 +15,8 @@ Scenario: NATO forces moving from Suwałki, Poland to Marijampolė, Lithuania.
 | Elevation data | Caleb |
 | Land cover data | Matthew |
 | Roads & water data | Guillermo & Cole |
-| Tool 1 coder | Avinash |
-| Tool 2 coder | Domenic |
+| Tool 1 coder | Domenic |
+| Tool 2 coder | Avinash |
 | Cartographer | Tej & Jed |
 | Presentation | All |
 
