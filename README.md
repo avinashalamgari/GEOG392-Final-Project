@@ -11,14 +11,14 @@ Scenario: NATO forces moving from Suwałki, Poland to Marijampolė, Lithuania.
 ## Team
 | Role | Name |
 |---|---|
-| Team Lead | |
-| Elevation data | |
-| Land cover data | |
-| Roads & water data | |
-| Tool 1 coder | |
-| Tool 2 coder | |
-| Cartographer | |
-| Presentation | |
+| Data Organization | Domenic & Avinash |
+| Elevation data | Caleb |
+| Land cover data | Matthew |
+| Roads & water data | Guillermo & Cole |
+| Tool 1 coder | Avinash |
+| Tool 2 coder | Domenic |
+| Cartographer | Tej & Jed |
+| Presentation | All |
 
 ## Data rules (everyone follows these)
 | Rule | Value |
