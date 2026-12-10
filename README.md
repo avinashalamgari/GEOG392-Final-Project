@@ -1,5 +1,5 @@
 [README.md](https://github.com/user-attachments/files/35645753/README.md)
-# Terrain as Intelligence
+# From Pixels to Pathways
 An open-source ArcPy Python toolbox for mapping vehicle mobility in the Suwałki Gap.
 GEOG 392 GIS Programming, Texas A&M University, Fall 2026
 
